@@ -87,7 +87,7 @@ For where to change the theme, navigation, data and pages, read [EDITING_GUIDE.m
 
 ## Diagram mapping
 
-The workflow/dataflow screens translate the original diagrams into case creation, evidence intake, integrity verification, Dissect, YARA, severity, storage, visualization, and report stages. Steps that need a real forensic backend are deliberately marked “not run” or “not connected”. Admin and Investigator/Viewer navigation follow the supplied role flowchart, with Viewer kept read-only in the UI.
+The workflow/dataflow screens translate the original diagrams case creation, evidence intake, integrity verification, Dissect, YARA, severity, storage, visualization, and report stages. Steps that need a real forensic backend are deliberately marked “not run” or “not connected”. Admin and Investigator/Viewer navigation follow the supplied role flowchart, with Viewer kept read-only in the UI.
 ## 📸 Application Preview
 
 ### Login Interface
